@@ -4,6 +4,8 @@ on:
   push:
     branches: [main]
     paths: [jarvis.zip, .github/workflows/build.yml]
+permissions:
+  contents: write
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -23,3 +25,11 @@ jobs:
           name: Jarvis-APK
           path: app/build/outputs/apk/debug/app-debug.apk
           if-no-files-found: error
+      - name: Releases sayfasina yayinla
+        if: github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cp app/build/outputs/apk/debug/app-debug.apk Jarvis.apk
+          gh release view android >/dev/null 2>&1 || gh release create android --target "$GITHUB_SHA" --title "Jarvis Android" --notes "Android 8.0 ve uzeri. Eski surum kuruluysa once kaldirin."
+          gh release upload android Jarvis.apk --clobber

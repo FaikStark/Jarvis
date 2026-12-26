@@ -4,6 +4,12 @@ Android ve Windows için Türkçe konuşan sesli yapay zekâ asistanı. Beynini 
 
 > Proje geliştirme aşamasındadır. Bazı özellikler henüz tüm cihazlarda test edilmemiştir.
 
+## İndir
+
+**[⬇ Jarvis.apk (Android)](https://github.com/FaikStark/Jarvis/releases/download/android/Jarvis.apk)**
+
+GitHub hesabı gerekmez. Android 8.0 veya üzeri. İndirdiğin dosyayı aç, istenirse "bilinmeyen kaynaklardan yükleme" izni ver. Eski sürüm kuruluysa önce kaldır.
+
 ## Özellikler
 
 | Özellik | Android | Windows |
@@ -33,13 +39,10 @@ Kurulum için bir Gemini API anahtarı önerilir: [Google AI Studio](https://ais
 
 ## Android kurulumu
 
-Gereksinim: Android 8.0 veya üzeri.
+1. Yukarıdaki bağlantıdan `Jarvis.apk` dosyasını indirip kur.
+2. İlk açılışta API anahtarını gir.
 
-1. `jarvis.zip` dosyasını deponun köküne koy.
-2. `.github/workflows/build.yml` derleme dosyasının depoda olduğundan emin ol.
-3. `main` dalına yükleme yapılınca derleme kendiliğinden başlar (**Actions → APK → Run workflow** ile elle de başlatılabilir).
-4. **Jarvis-APK** çıktısını indirip `app-debug.apk` dosyasını kur.
-5. İlk açılışta API anahtarını gir.
+Kendin derlemek istersen: `main` dalında `jarvis.zip` değiştiğinde derleme kendiliğinden başlar ve APK [Releases](https://github.com/FaikStark/Jarvis/releases) sayfasında güncellenir (**Actions → APK → Run workflow** ile elle de başlatılabilir).
 
 Her derleme farklı bir imza kullanır. Güncellemeden önce eski sürümü kaldır.
 
