@@ -16,7 +16,8 @@ Android ve Windows için Türkçe konuşan sesli yapay zekâ asistanı. Beynini 
 | Program/uygulama, YouTube, Spotify açma | ✅ | ✅ |
 | Arama, SMS, onaylı WhatsApp mesajı | ✅ | — |
 | Alarm, hatırlatıcı, navigasyon, el feneri | ✅ | — |
-| Fotoğraf anlatma, Asena ve Omega karakterleri | ✅ | — |
+| Fotoğraf anlatma | ✅ | — |
+| Jarvis, Friday ve Ultron kişilik çipleri | ✅ | — |
 | Ekrandakini özetleme ve çevirme | ✅ | ✅ |
 | Pano asistanı, sesle yazdırma, dosya bulma | — | ✅ |
 | Sistem göstergeleri, YouTube stüdyosu | — | ✅ |
@@ -36,7 +37,7 @@ Gereksinim: Android 8.0 veya üzeri.
 
 1. `jarvis.zip` dosyasını deponun köküne koy.
 2. `.github/workflows/build.yml` derleme dosyasının depoda olduğundan emin ol.
-3. **Actions → APK → Run workflow** adımlarını izle.
+3. `main` dalına yükleme yapılınca derleme kendiliğinden başlar (**Actions → APK → Run workflow** ile elle de başlatılabilir).
 4. **Jarvis-APK** çıktısını indirip `app-debug.apk` dosyasını kur.
 5. İlk açılışta API anahtarını gir.
 
@@ -55,7 +56,7 @@ Kısayollar: `F2` konuş, `Esc` sustur.
 
 ## Örnek komutlar
 
-- "Hey Jarvis, saat kaç?"
+- "Hey Jarvis, saat kaç?" *(Android'de "Hey Friday" ve "Hey Ultron" da olur)*
 - "YouTube'da lo-fi aç"
 - "Sabah 7'ye alarm kur" *(Android)*
 - "Aydınlat beni" *(Windows)*
